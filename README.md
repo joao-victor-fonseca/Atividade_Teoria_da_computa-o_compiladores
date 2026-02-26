@@ -20,6 +20,5 @@ O projeto é composto por duas classes principais:
 
 ## 💻 Tecnologias Utilizadas
 
-- **Linguagem:** Java (JDK 8 ou superior)
 - **Estruturas de Dados:** `Stack`, `ArrayList`, `Arrays`
 - **Controle de Fluxo:** `for`, `switch-case`, `while`
